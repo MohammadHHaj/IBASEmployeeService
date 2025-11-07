@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("IBASEmployeeService")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+83178e3d5bd41e7b03fb43babfb5c9d49dbb1cb6")]
 [assembly: System.Reflection.AssemblyProductAttribute("IBASEmployeeService")]
 [assembly: System.Reflection.AssemblyTitleAttribute("IBASEmployeeService")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

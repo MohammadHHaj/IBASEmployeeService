@@ -39,32 +39,32 @@ namespace IBASEmployeeService.Controllers
                 // ✅ Nye i IT
                 new Employee() {
                     Id = "24",
-                    Name = "Sofie IT",
+                    Name = "Sofie Sofiesen",
                     Email = "soit@ibas.dk",
                     Department = new Department() { Id = 3, Name = "it" }
                 },
                 new Employee() {
                     Id = "25",
-                    Name = "Martin IT",
+                    Name = "Martin Martin",
                     Email = "mait@ibas.dk",
                     Department = new Department() { Id = 3, Name = "it" }
                 },
                 new Employee() {
                     Id = "26",
-                    Name = "Lars IT",
+                    Name = "Lars Larsen",
                     Email = "lait@ibas.dk",
                     Department = new Department() { Id = 3, Name = "it" }
                 },
                 // ✅ Nye i Kantinen
                 new Employee() {
                     Id = "27",
-                    Name = "Sara Køkken",
+                    Name = "Sara Hansen",
                     Email = "sako@ibas.dk",
                     Department = new Department() { Id = 4, Name = "kantinen" }
                 },
                 new Employee() {
                     Id = "28",
-                    Name = "Jonas Køkken",
+                    Name = "Jonas Oldegaard",
                     Email = "joko@ibas.dk",
                     Department = new Department() { Id = 4, Name = "kantinen" }
                 }
