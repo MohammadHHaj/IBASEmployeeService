@@ -31,3 +31,4 @@
 /Users/mohammadhaj/RiderProjects/IBASEmployeeService/obj/Debug/net9.0/IBASEmployeeService.pdb
 /Users/mohammadhaj/RiderProjects/IBASEmployeeService/obj/Debug/net9.0/IBASEmployeeService.genruntimeconfig.cache
 /Users/mohammadhaj/RiderProjects/IBASEmployeeService/obj/Debug/net9.0/ref/IBASEmployeeService.dll
+/Users/mohammadhaj/RiderProjects/IBASEmployeeService/obj/Debug/net9.0/IBASEmployeeService.sourcelink.json
