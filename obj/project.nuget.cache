@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "hmP3K4MEzbs=",
+  "success": true,
+  "projectFilePath": "/Users/mohammadhaj/RiderProjects/IBASEmployeeService/IBASEmployeeService.csproj",
+  "expectedPackageFiles": [
+    "/Users/mohammadhaj/.nuget/packages/microsoft.aspnetcore.openapi/9.0.1/microsoft.aspnetcore.openapi.9.0.1.nupkg.sha512",
+    "/Users/mohammadhaj/.nuget/packages/microsoft.openapi/1.6.17/microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
