@@ -36,7 +36,7 @@ namespace IBASEmployeeService.Controllers
                     Email = "kami@ibas.dk",
                     Department = new Department() { Id = 2, Name = "Support" }
                 },
-                // ✅ Nye i IT
+                
                 new Employee() {
                     Id = "24",
                     Name = "Sofie Sofiesen",
@@ -55,7 +55,7 @@ namespace IBASEmployeeService.Controllers
                     Email = "lait@ibas.dk",
                     Department = new Department() { Id = 3, Name = "it" }
                 },
-                // ✅ Nye i Kantinen
+             
                 new Employee() {
                     Id = "27",
                     Name = "Sara Hansen",
